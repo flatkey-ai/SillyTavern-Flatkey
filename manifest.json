@@ -1,0 +1,17 @@
+{
+    "display_name": "Flatkey",
+    "author": "Flatkey",
+    "version": "1.0.0",
+    "homePage": "https://github.com/flatkey-ai/SillyTavern-Flatkey",
+    "js": "index.js",
+    "loading_order": 100,
+    "auto_update": true,
+    "minimum_client_version": "1.20.0",
+    "hooks": {
+        "activate": "onActivate",
+        "enable": "onActivate",
+        "disable": "onDisable",
+        "delete": "onDisable",
+        "clean": "onDisable"
+    }
+}
