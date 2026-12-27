@@ -9,7 +9,7 @@ Adds **Flatkey** to SillyTavern's Chat Completion sources. Pick it by name, ente
 ## Requirements
 
 - SillyTavern 1.20.0 or newer.
-- A Flatkey account with credit, and an API key from [console.flatkey.ai/keys](https://console.flatkey.ai/keys?utm_source=sillytavern&utm_medium=plugin&utm_campaign=own_sillytavern).
+- A Flatkey account with credit, and an API key from [console.flatkey.ai/keys](https://console.flatkey.ai/sign-up?redirect=/keys&utm_source=sillytavern&utm_medium=plugin&utm_campaign=own_sillytavern).
 
 ## Install
 
