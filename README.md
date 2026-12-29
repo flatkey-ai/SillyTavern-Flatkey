@@ -1,8 +1,8 @@
 # Flatkey for SillyTavern
 
-Adds **Flatkey** to SillyTavern's Chat Completion sources. Pick it by name, enter your API key and chat with DeepSeek, GLM, Kimi, Qwen and other models. There is no address to type.
+Adds **Flatkey** to SillyTavern's Chat Completion sources. Pick it by name, enter your API key and chat with Gemini, DeepSeek, Qwen, Kimi, GLM and other models. There is no address to type.
 
-[Flatkey](https://flatkey.ai/?utm_source=sillytavern&utm_medium=plugin&utm_campaign=own_sillytavern) is a paid AI infrastructure platform with one API key for AI models and tools. This extension is made and maintained by Flatkey.
+[Flatkey](https://flatkey.ai/?utm_source=sillytavern&utm_medium=plugin&utm_campaign=own_sillytavern) is an AI infrastructure platform with one API key for AI models and tools: images (Nano Banana 3, GPT Image 2.6), video (Seedance 2.5, Kling 4.0, Wan 3.0) and text (Gemini, DeepSeek, Qwen, Kimi, GLM). It is a paid service. This extension is made and maintained by Flatkey.
 
 ![Flatkey selected in SillyTavern's API Connections](picture.png)
 
